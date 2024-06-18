@@ -27,4 +27,8 @@ If there are not any errors, you could build project using:
 make build
 ```
 The result program is _builddid/spl_.
-
+Optionaly you can copy executable file anywhere. For example you can copy executable to _/usr/bin/_ or _/bin/_:
+```
+cp ./builddir/spl /usr/bin/spl // to copy to /usr/bin/
+cp ./builddir/spl /bin/spl     // to copy to /bin/
+```
