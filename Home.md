@@ -7,4 +7,4 @@
 * -GitHub: _https://github.com/val-t-develop/spl_
 * -GitLab: _https://gitlab.com/val.t.develop/spl_
 
-### To find code examples written using SPL go to _res/examples_
+### To find code examples written using SPL go to _examples_ directory.
