@@ -1,0 +1,30 @@
+# Building from source code
+SPL compiler depends on llvm infrastructure so to build SPL compiler you must install llvm on your computer. SPL need _llvm-18.0.0_ or higher.
+Also you need to install _make_, _meson_, and a _c++ compiler_ (_clang_ or _gcc_ are recomended).
+
+### _Linux_ is supported officialy. _MacOS_ should work fine. _Windows_ is not supported yet.
+
+To build SPL compiler you should download source code:
+```
+git clone https://github.com/val-t-develop/spl
+```
+or 
+```
+git clone https://gitlab.com/val.t.develop/spl
+```
+Then go to downloaded directory:
+```
+cd spl
+```
+Then setup your build. You should choose the compiler:
+```
+make setup_clang // for clang++
+make setup_gcc   // for g++
+make setup       // use default system compiler
+```
+If there are not any errors, you could build project using:
+```
+make build
+```
+The result program is _builddid/spl_.
+
