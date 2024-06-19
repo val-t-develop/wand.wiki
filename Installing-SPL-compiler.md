@@ -39,3 +39,8 @@ Optionaly you can copy executable file anywhere. For example you can copy execut
 cp ./builddir/spl /usr/bin/spl // to copy to /usr/bin/
 cp ./builddir/spl /bin/spl     // to copy to /bin/
 ```
+Optionaly you can copy standard library to _/usr/incude/spl/spl_ or specify path to it all the times you are compiling. For example:
+```
+mkdir /usr/include/spl
+cp -r res/spl /usr/include/spl/spl
+```
