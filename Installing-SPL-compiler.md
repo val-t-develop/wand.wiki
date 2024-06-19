@@ -1,8 +1,15 @@
-# Building from source code
+# Dependencies
 SPL compiler depends on llvm infrastructure so to build SPL compiler you must install llvm on your computer. SPL need _llvm-18.0.0_ or higher.
 Also you need to install _make_, _meson_, and a _c++ compiler_ (_clang_ or _gcc_ are recomended).
-
 ### _Linux_ is supported officialy. _MacOS_ should work fine. _Windows_ is not supported yet.
+# Installing
+## Using installation scripts
+To build and install compiler to _/bin_ you should execute _install.sh_ script with root permissions. You can do it by executing
+```
+sudo sh install.sh
+```
+It will build compiler and copy it to _/bin_ directory.
+## Building from source code
 
 To build SPL compiler you should download source code:
 ```
