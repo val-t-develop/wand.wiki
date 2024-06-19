@@ -5,6 +5,11 @@ package name.of.package;
 ```
 PACKAGE NAME IS THE NAME OF DIRECTORY WHERE FILE IS STORED, NOT A NAME OF FILE!
 You should run compiler in directory that contains package directory.
+# Imports
+In any file you can add import command with name of package you want to import. Import command looks like this:
+```
+import name.of.package.you.want.to.import;
+```
 # Compiling project
 To compile your project you should run SPL compiler by executing _spl_ command. You should give to compiler such arguments:
 * Directory or directories where packages needed for your project are stored
