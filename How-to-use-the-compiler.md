@@ -22,8 +22,8 @@ where ... are your compilation arguments.
 spl your_working_directory ...
 ```
 where ... are your compilation arguments.
-* NOT_WORKING_NOW! You may specify other standard library path to compiler like this
+* You may specify other standard library path to compiler like this
 ```
-spl path_to_standard_library your_working_directory ...
+spl path_to_directory_where_spl_directory_is your_working_directory ...
 ```
 where ... are your compilation arguments.
