@@ -11,19 +11,4 @@ spl ...
 ```
 Here ... are your compilation arguments.
 # Standard library
-If you use compiler in _res_ directory you do not need do anything. If you use compiler in any directory you _must_ specify standard library path to compiler. There are few ways to do it.
-* You may copy _res/spl_ directory to your working directory and set it as input file like this
-```
-spl your_working_directory/spl your_other_files ...
-```
-where ... are your compilation arguments.
-* You may copy _res/spl_ directory to your working directory and set all your working directory as input file like this
-```
-spl your_working_directory ...
-```
-where ... are your compilation arguments.
-* You may specify other standard library path to compiler like this
-```
-spl path_to_directory_where_spl_directory_is your_working_directory ...
-```
-where ... are your compilation arguments.
+If you use compiler in _res_ directory you do not need do anything. If you use compiler in any directory SPL compiler will use standard library form _/usr/include/spl_.
