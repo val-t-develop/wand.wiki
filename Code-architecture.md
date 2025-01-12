@@ -13,7 +13,7 @@ modifiers type methodName(arguments) {
 
 }
 ```
-where modifiers are modifiers of method (look in one of wiki`s pages), type is type that method returns (look in one of wiki`s pages), methodName is name of method (it can bee anything you want, that is allowed by WAND, look in one of wiki`s pages), arguments are arguments of function splited by comma. Argumemt structure is:
+where modifiers are modifiers of method (look in one of wiki's pages), type is type that method returns (look in one of wiki`s pages), methodName is name of method (it can bee anything you want, that is allowed by WAND, look in one of wiki's pages), arguments are arguments of function splited by comma. Argumemt structure is:
 ```
 type name
 ```
